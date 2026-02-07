@@ -1,0 +1,6 @@
+/Users/kirarud/Projects/lessons/lessons/bin/Debug/lessons.exe
+/Users/kirarud/Projects/lessons/lessons/bin/Debug/lessons.pdb
+/Users/kirarud/Projects/lessons/lessons/obj/Debug/lessons.csproj.AssemblyReference.cache
+/Users/kirarud/Projects/lessons/lessons/obj/Debug/lessons.csproj.CoreCompileInputs.cache
+/Users/kirarud/Projects/lessons/lessons/obj/Debug/lessons.exe
+/Users/kirarud/Projects/lessons/lessons/obj/Debug/lessons.pdb

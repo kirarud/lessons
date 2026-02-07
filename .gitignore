@@ -1,0 +1,10 @@
+node_modules
+venv
+__pycache__
+.DS_Store
+*.pyc
+*.pyo
+.env
+.env.local
+db.sqlite3
+*.log
